@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lektion 19 · Essen und Trinken</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Fredoka:wght@500;700&family=Nunito:wght@600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+ <a class="back" href="index.html">← Усі уроки</a>
+ <div class="top"><h1 id="ttl">Lektion 19</h1><div class="stars" id="stars">⭐ 0</div></div>
+ <div class="map" id="map"></div>
+ <div class="sheet" id="game"></div>
+ <p class="credit" id="credit"></p>
+</div>
+<script>
+window.LESSON={
+ title:'Lektion 19 · Essen und Trinken',
+ done:'Lektion 19 geschafft!',
+ photos:{
+  apfel:{id:'photo-1619546813926-a78fa6372cd2',de:'der Apfel'},
+  banane:{id:'photo-1587132137056-bfbf0166836e',de:'die Banane'},
+  milch:{id:'photo-1643114453626-97ae781657b6',de:'die Milch'},
+  saft:{id:'photo-1577680716097-9a565ddc2007',de:'der Saft'},
+  wasser:{id:'photo-1643114451704-8f44b1d1a681',de:'das Wasser'},
+  brot:{id:'photo-1693480532368-de842fb9dcf4',de:'das Brot'},
+  ei:{id:'photo-1691480158362-d958b907dc35',de:'das Ei'}
+ },
+ levels:[
+  {type:'see',name:'Was ist das?',title:'Was ist das?',hint:'Подивись на фото і обери правильне слово.',keys:['apfel','banane','milch','saft','wasser','brot','ei']},
+  {type:'hear',name:'Hör zu!',title:'Hör zu!',hint:'Натисни 🔊, послухай і знайди фото.',keys:['apfel','banane','milch','saft','wasser','brot']},
+  {type:'quiz',name:'Viele',title:'Eins oder viele?',hint:'Один предмет — а якщо їх багато?',items:[
+   {photo:'apfel',q:'ein Apfel → zwei …',o:['Äpfel','Apfels','Apfelen'],a:'Äpfel',say:'zwei Äpfel'},
+   {photo:'banane',q:'eine Banane → drei …',o:['Bananen','Bananes','Banane'],a:'Bananen',say:'drei Bananen'},
+   {photo:'ei',q:'ein Ei → vier …',o:['Eier','Eis','Eien'],a:'Eier',say:'vier Eier'},
+   {photo:'brot',q:'ein Brot → zwei …',o:['Brote','Broten','Brots'],a:'Brote',say:'zwei Brote'}]},
+  {type:'quiz',name:'mögen',title:'Ich mag …',hint:'Обери правильну форму дієслова mögen.',items:[
+   {q:'Ich … Milch.',o:['mag','magst','mögen'],a:'mag',say:'Ich mag Milch.'},
+   {q:'Du … Bananen.',o:['magst','mag','mögt'],a:'magst',say:'Du magst Bananen.'},
+   {q:'Lena … Brot.',o:['mag','magst','mögen'],a:'mag',say:'Lena mag Brot.'},
+   {q:'Wir … Saft.',o:['mögen','mag','magst'],a:'mögen',say:'Wir mögen Saft.'},
+   {q:'Magst du Äpfel? (так)',o:['Ja, ich mag Äpfel.','Nein, ich mag keine Äpfel.','Ja, du magst Äpfel.'],a:'Ja, ich mag Äpfel.',say:'Ja, ich mag Äpfel.'}]},
+  {type:'build',name:'Sätze',title:'Satz-Baumeister',hint:'Натискай слова по порядку і склади речення.',items:[
+   {de:'Ich mag Bananen.',uk:'Я люблю банани.'},
+   {de:'Magst du Milch?',uk:'Ти любиш молоко?'},
+   {de:'Ich trinke gern Wasser.',uk:'Я із задоволенням п\'ю воду.'},
+   {de:'Wir essen Brot und Eier.',uk:'Ми їмо хліб і яйця.'}]}
+ ]
+};
+</script>
+<script src="game.js"></script>
+</body>
+</html>

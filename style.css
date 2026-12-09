@@ -1,0 +1,77 @@
+/* VOICE: warm, playful scrapbook — a kids' homework notebook
+   IDEA: real photos cut out and laid on pink paper, labels on washi tape
+   PICTURE: the current photo sits large on a paper sheet, tape strips as answers
+   COLOUR and TYPE: Barbie Deutsch pink + butter yellow + lilac on paper; Fredoka + Caveat
+   LAYOUT: one centered paper sheet, progress chips above, big tap targets */
+:root{--paper:#fffdf8;--bg:#f8d7e6;--ink:#3a1830;--soft:#8a5a76;--pink:#e06fa5;--dpink:#a8336d;--yel:#f9f5b8;--lil:#b2abca;--ok:#2dc75c;--no:#ff6464}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;min-height:100vh;color:var(--ink);font:17px/1.5 Nunito,system-ui,sans-serif;overflow-x:clip;
+ background-color:var(--bg);
+ background-image:radial-gradient(rgba(255,255,255,.55) 1px,transparent 1.4px),radial-gradient(rgba(168,51,109,.07) 1px,transparent 1.4px);
+ background-size:22px 22px,13px 13px;background-position:0 0,7px 9px}
+h1,h2,.f{font-family:Fredoka,Nunito,sans-serif}
+button{font:inherit;cursor:pointer;border:0;color:inherit;background:none}
+button:focus-visible{outline:4px solid var(--dpink);outline-offset:4px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+.wrap{max-width:820px;margin:0 auto;padding:22px 16px 48px}
+.top{display:flex;align-items:center;gap:12px;flex-wrap:wrap;justify-content:space-between}
+.top h1{margin:0;font-size:clamp(28px,6vw,44px);line-height:1.05;color:var(--dpink)}
+.back{font-weight:800;color:var(--dpink);text-decoration:none}
+.stars{background:var(--paper);border-radius:14px;padding:6px 16px;font-family:Fredoka,sans-serif;font-weight:700;font-size:20px;transform:rotate(2deg);box-shadow:0 2px 0 rgba(58,24,48,.12),0 8px 18px rgba(168,51,109,.15)}
+.map{display:flex;gap:8px;margin:18px 0;flex-wrap:wrap}
+.map span{flex:1 1 0;min-width:60px;text-align:center;padding:7px 6px;border-radius:10px;background:rgba(255,253,248,.7);font-weight:800;font-size:14px;color:var(--soft)}
+.map span.on{background:var(--paper);color:var(--dpink);box-shadow:inset 0 0 0 3px var(--pink)}
+.map span.done{background:var(--pink);color:#fff}
+
+/* paper sheet */
+.sheet{position:relative;background:var(--paper);border-radius:6px;padding:clamp(22px,4vw,40px);
+ box-shadow:0 1px 0 rgba(58,24,48,.08),0 18px 40px -12px rgba(168,51,109,.35);transform:rotate(-.4deg)}
+.sheet::before,.sheet::after{content:"";position:absolute;top:-14px;width:120px;height:34px;opacity:.85;
+ background:repeating-linear-gradient(45deg,rgba(224,111,165,.75) 0 8px,rgba(249,245,184,.85) 8px 16px)}
+.sheet::before{left:24px;transform:rotate(-6deg)}
+.sheet::after{right:24px;transform:rotate(5deg);background:repeating-linear-gradient(-45deg,rgba(178,171,202,.85) 0 8px,rgba(255,255,255,.8) 8px 16px)}
+.lvl{display:inline-block;font-family:Caveat,cursive;font-weight:700;font-size:24px;color:var(--dpink)}
+.sheet h2{margin:2px 0 4px;font-size:clamp(26px,5vw,38px);line-height:1.1}
+.hint{color:var(--soft);margin:0 0 14px}
+
+/* cut-out photo on paper */
+.photo{display:block;margin:6px auto 10px;width:min(380px,78vw);aspect-ratio:1;object-fit:contain;mix-blend-mode:multiply;filter:contrast(1.08) brightness(1.06) saturate(1.1)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.pick{position:relative;background:#fff;border-radius:4px;padding:10px;box-shadow:0 10px 22px -12px rgba(58,24,48,.45);transition:transform .15s}
+.pick:nth-child(odd){transform:rotate(-1.6deg)}.pick:nth-child(even){transform:rotate(1.4deg)}
+.pick img{display:block;width:100%;aspect-ratio:1;object-fit:contain;mix-blend-mode:multiply;filter:contrast(1.08) brightness(1.06)}
+.pick.ok{box-shadow:0 0 0 5px var(--ok)}.pick.no{box-shadow:0 0 0 5px var(--no);animation:shake .3s}
+
+/* washi tape labels */
+.tapes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 14px;margin-top:8px}
+.tape{position:relative;padding:14px 18px;min-height:60px;font-family:Fredoka,sans-serif;font-weight:700;font-size:clamp(20px,4.6vw,26px);color:var(--ink);
+ background:repeating-linear-gradient(90deg,rgba(249,245,184,.95) 0 14px,rgba(252,236,170,.95) 14px 28px);
+ clip-path:polygon(0 8%,3% 0,6% 9%,9% 0,12% 8%,88% 6%,91% 0,94% 9%,97% 0,100% 8%,100% 92%,97% 100%,94% 91%,91% 100%,88% 93%,12% 94%,9% 100%,6% 91%,3% 100%,0 92%);
+ transition:transform .12s;filter:drop-shadow(0 3px 2px rgba(58,24,48,.12))}
+.tape:nth-child(4n+1){transform:rotate(-2.5deg)}
+.tape:nth-child(4n+2){transform:rotate(2deg);background:repeating-linear-gradient(90deg,rgba(243,196,206,.95) 0 14px,rgba(236,176,194,.95) 14px 28px)}
+.tape:nth-child(4n+3){transform:rotate(1.5deg);background:repeating-linear-gradient(90deg,rgba(222,218,255,.95) 0 14px,rgba(205,199,246,.95) 14px 28px)}
+.tape:nth-child(4n){transform:rotate(-1.8deg);background:repeating-linear-gradient(45deg,rgba(255,255,255,.95) 0 6px,rgba(243,196,206,.9) 6px 12px)}
+.tape:active{transform:scale(.97)}
+.tape.ok{background:var(--ok)!important;color:#fff}
+.tape.no{background:var(--no)!important;color:#fff;animation:shake .3s}
+.label{display:inline-block;margin:0 auto;padding:8px 22px;font-family:Caveat,cursive;font-weight:700;font-size:32px;color:var(--dpink);transform:rotate(-3deg);
+ background:repeating-linear-gradient(90deg,rgba(243,196,206,.95) 0 14px,rgba(236,176,194,.95) 14px 28px);
+ clip-path:polygon(0 10%,4% 0,8% 10%,92% 6%,96% 0,100% 10%,100% 90%,96% 100%,92% 90%,8% 94%,4% 100%,0 90%)}
+.center{text-align:center}
+@keyframes shake{25%{translate:-6px 0}75%{translate:6px 0}}
+
+.say{display:flex;align-items:center;justify-content:center;gap:10px;margin:10px auto 20px;background:var(--pink);color:#fff;border-radius:999px;padding:14px 28px;font-family:Fredoka,sans-serif;font-weight:700;font-size:22px;box-shadow:0 5px 0 var(--dpink)}
+.fb{min-height:32px;text-align:center;font-family:Caveat,cursive;font-weight:700;font-size:30px;color:var(--dpink);margin-top:14px}
+.row{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;min-height:76px;padding:14px;border:3px dashed var(--lil);border-radius:8px;margin-bottom:14px}
+.row .tape,.pool .tape{min-height:48px;padding:10px 16px;font-size:20px}
+.pool{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+.uk{font-style:italic;color:var(--soft);text-align:center;margin-bottom:10px}
+.next{display:block;margin:18px auto 0;background:var(--dpink);color:#fff;border-radius:999px;padding:14px 34px;font-family:Fredoka,sans-serif;font-weight:700;font-size:22px}
+.end{text-align:center}
+.credit{font-size:13px;color:var(--soft);text-align:center;margin-top:18px}
+.credit a{color:var(--soft)}
+.conf{position:fixed;top:-30px;width:14px;height:26px;pointer-events:none;animation:fall 2.8s linear forwards;border-radius:2px}
+@keyframes fall{to{transform:translateY(112vh) rotate(540deg)}}
+@media(max-width:480px){.tapes{grid-template-columns:minmax(0,1fr)}}
