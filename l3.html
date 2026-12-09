@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lektion 3 · Woher kommst du?</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Fredoka:wght@500;700&family=Nunito:wght@600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+ <a class="back" href="index.html">← Усі уроки</a>
+ <div class="top"><h1 id="ttl">Lektion 3</h1><div class="stars" id="stars">⭐ 0</div></div>
+ <div class="map" id="map"></div>
+ <div class="sheet" id="game"></div>
+ <p class="credit" id="credit"></p>
+</div>
+<script>
+window.LESSON={
+ title:'Lektion 3 · Woher kommst du?',
+ done:'Lektion 3 geschafft!',
+ photos:{},
+ levels:[
+  {type:'quiz',name:'Länder',title:'Welches Land?',hint:'Подивись на прапор і обери країну.',items:[
+   {shape:'flag',swatch:'linear-gradient(#111 0 33.4%,#dd0000 0 66.7%,#ffce00 0)',q:'Das ist …',o:['Deutschland','Österreich','Polen'],a:'Deutschland',say:'Das ist Deutschland.'},
+   {shape:'flag',swatch:'linear-gradient(#ed2939 0 33.4%,#fff 0 66.7%,#ed2939 0)',q:'Das ist …',o:['Österreich','Polen','die Schweiz'],a:'Österreich',say:'Das ist Österreich.'},
+   {shape:'flag',swatch:'linear-gradient(#0057b7 0 50%,#ffd700 0)',q:'Das ist …',o:['die Ukraine','Italien','Polen'],a:'die Ukraine',say:'Das ist die Ukraine.'},
+   {shape:'flag',swatch:'linear-gradient(#fff 0 50%,#dc143c 0)',q:'Das ist …',o:['Polen','Österreich','Deutschland'],a:'Polen',say:'Das ist Polen.'},
+   {shape:'flag',swatch:'linear-gradient(90deg,#009246 0 33.4%,#fff 0 66.7%,#ce2b37 0)',q:'Das ist …',o:['Italien','Frankreich','die Ukraine'],a:'Italien',say:'Das ist Italien.'},
+   {shape:'flag',swatch:'linear-gradient(90deg,#0055a4 0 33.4%,#fff 0 66.7%,#ef4135 0)',q:'Das ist …',o:['Frankreich','Italien','Polen'],a:'Frankreich',say:'Das ist Frankreich.'},
+   {shape:'flag',swatch:'linear-gradient(#fff,#fff) center/40% 13% no-repeat,linear-gradient(#fff,#fff) center/9% 58% no-repeat,#d52b1e',q:'Das ist …',o:['die Schweiz','Österreich','Deutschland'],a:'die Schweiz',say:'Das ist die Schweiz.'}]},
+  {type:'quiz',name:'Städte',title:'Wo ist das?',hint:'У якій країні це місто?',items:[
+   {q:'Berlin ist in …',o:['Deutschland','Österreich','Polen'],a:'Deutschland',say:'Berlin ist in Deutschland.'},
+   {q:'Wien ist in …',o:['Österreich','Deutschland','Italien'],a:'Österreich',say:'Wien ist in Österreich.'},
+   {q:'Kyjiw ist in der …',o:['Ukraine','Schweiz','Polen'],a:'Ukraine',say:'Kyjiw ist in der Ukraine.'},
+   {q:'Rom ist in …',o:['Italien','Frankreich','Österreich'],a:'Italien',say:'Rom ist in Italien.'},
+   {q:'Paris ist in …',o:['Frankreich','Italien','Deutschland'],a:'Frankreich',say:'Paris ist in Frankreich.'},
+   {q:'Zürich ist in der …',o:['Schweiz','Ukraine','Polen'],a:'Schweiz',say:'Zürich ist in der Schweiz.'}]},
+  {type:'quiz',name:'kommen',title:'Ich komme aus …',hint:'Обери правильну форму слова.',items:[
+   {q:'Ich … aus der Ukraine.',o:['komme','kommst','kommt'],a:'komme',say:'Ich komme aus der Ukraine.'},
+   {q:'Woher … du?',o:['kommst','komme','kommt'],a:'kommst',say:'Woher kommst du?'},
+   {q:'Laura … aus Deutschland.',o:['kommt','kommst','komme'],a:'kommt',say:'Laura kommt aus Deutschland.'},
+   {q:'Ich … in Vinnytsia.',o:['wohne','wohnst','wohnt'],a:'wohne',say:'Ich wohne in Vinnytsia.'},
+   {q:'Wo … du?',o:['wohnst','wohne','wohnt'],a:'wohnst',say:'Wo wohnst du?'},
+   {q:'Woher kommst du?',o:['Ich komme aus Polen.','Ich heiße Polen.','Ich bin Polen alt.'],a:'Ich komme aus Polen.'}]},
+  {type:'build',name:'Sätze',title:'Satz-Baumeister',hint:'Натискай слова по порядку і склади речення.',items:[
+   {de:'Ich komme aus der Ukraine.',uk:'Я з України.'},
+   {de:'Woher kommst du?',uk:'Звідки ти?'},
+   {de:'Ich wohne in Berlin.',uk:'Я живу в Берліні.'},
+   {de:'Und wer bist du?',uk:'А ти хто?'}]}
+ ]
+};
+</script>
+<script src="game.js"></script>
+</body>
+</html>

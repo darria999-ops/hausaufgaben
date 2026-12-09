@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lektion 4 · Meine Sachen</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Fredoka:wght@500;700&family=Nunito:wght@600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+ <a class="back" href="index.html">← Усі уроки</a>
+ <div class="top"><h1 id="ttl">Lektion 4</h1><div class="stars" id="stars">⭐ 0</div></div>
+ <div class="map" id="map"></div>
+ <div class="sheet" id="game"></div>
+ <p class="credit" id="credit"></p>
+</div>
+<script>
+window.LESSON={
+ title:'Lektion 4 · Meine Sachen',
+ done:'Lektion 4 geschafft!',
+ photos:{
+  ball:{id:'photo-1575361204480-aadea25e6e68',de:'der Ball'},
+  fahrrad:{id:'photo-1789145349184-bb9032f6caa9',de:'das Fahrrad'},
+  handy:{id:'photo-1692729928780-dc35089aaaa1',de:'das Handy'},
+  gitarre:{id:'photo-1706356104839-5d3a4e8eb35f',de:'die Gitarre'},
+  stuhl:{id:'photo-1748975026839-e68da17878b3',de:'der Stuhl'},
+  lampe:{id:'photo-1598789858997-66ad403aa8e1',de:'die Lampe'},
+  buch:{id:'photo-1640628188924-4e5953b5ac39',de:'das Buch'},
+  laptop:{id:'photo-1588872657578-7efd1f1555ed',de:'der Laptop'}
+ },
+ levels:[
+  {type:'see',name:'Was ist das?',title:'Was ist das?',hint:'Подивись на фото і обери правильне слово.',keys:['ball','fahrrad','handy','gitarre','stuhl','lampe','buch','laptop']},
+  {type:'hear',name:'Hör zu!',title:'Hör zu!',hint:'Натисни 🔊, послухай і знайди фото.',keys:['ball','fahrrad','handy','gitarre','stuhl','lampe']},
+  {type:'quiz',name:'der die das',title:'der, die oder das?',hint:'Який артикль у цього слова?',items:[
+   {photo:'ball',q:'… Ball',o:['der','die','das'],a:'der',say:'der Ball'},
+   {photo:'fahrrad',q:'… Fahrrad',o:['das','der','die'],a:'das',say:'das Fahrrad'},
+   {photo:'handy',q:'… Handy',o:['das','die','der'],a:'das',say:'das Handy'},
+   {photo:'gitarre',q:'… Gitarre',o:['die','der','das'],a:'die',say:'die Gitarre'},
+   {photo:'stuhl',q:'… Stuhl',o:['der','das','die'],a:'der',say:'der Stuhl'},
+   {photo:'lampe',q:'… Lampe',o:['die','das','der'],a:'die',say:'die Lampe'},
+   {photo:'buch',q:'… Buch',o:['das','der','die'],a:'das',say:'das Buch'}]},
+  {type:'quiz',name:'Wie findest du …?',title:'Wie findest du …?',hint:'👍 — подобається, 😐 — так собі. Обери відповідь.',items:[
+   {photo:'gitarre',q:'Wie findest du die Gitarre? 👍',o:['Toll!','Na ja.','Tschüss!'],a:'Toll!'},
+   {photo:'lampe',q:'Wie findest du die Lampe? 😐',o:['Na ja.','Super!','Hallo!'],a:'Na ja.'},
+   {photo:'fahrrad',q:'Wie … du das Fahrrad?',o:['findest','finde','findet'],a:'findest',say:'Wie findest du das Fahrrad?'},
+   {photo:'handy',q:'Ich … das Handy cool.',o:['finde','findest','findet'],a:'finde',say:'Ich finde das Handy cool.'},
+   {photo:'laptop',q:'Laura … den Laptop super.',o:['findet','finde','findest'],a:'findet',say:'Laura findet den Laptop super.'}]},
+  {type:'build',name:'Sätze',title:'Satz-Baumeister',hint:'Натискай слова по порядку і склади речення.',items:[
+   {de:'Das ist mein Ball.',uk:'Це мій мʼяч.'},
+   {de:'Wie findest du das Fahrrad?',uk:'Як тобі велосипед?'},
+   {de:'Ich finde die Gitarre toll.',uk:'Мені дуже подобається гітара.'},
+   {de:'Das ist eine Lampe.',uk:'Це лампа.'}]}
+ ]
+};
+</script>
+<script src="game.js"></script>
+</body>
+</html>

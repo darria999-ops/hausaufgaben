@@ -8,6 +8,7 @@ let voice=null;
 function pickVoice(){try{voice=speechSynthesis.getVoices().find(v=>/^de/i.test(v.lang))||null}catch(e){}}
 try{pickVoice();speechSynthesis.onvoiceschanged=pickVoice}catch(e){}
 function say(t){try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.lang='de-DE';u.rate=.82;if(voice)u.voice=voice;speechSynthesis.speak(u)}catch(e){}}
+function media(q){return q.photo?`<img class="photo" src="${img(q.photo)}" alt="">`:q.big?`<div class="big">${esc(q.big)}</div>`:q.swatch?`<div class="sw ${q.shape==='flag'?'flag':'blob'}" style="background:${esc(q.swatch)}"></div>`:''}
 const PRAISE=['Super!','Richtig!','Toll!','Prima!','Klasse!'];
 let stars=0,lvl=0,round=0,lock=false,max=0;
 L.levels.forEach(l=>max+=l.type==='see'||l.type==='hear'?l.keys.length:l.items.length);
@@ -31,8 +32,12 @@ const RUN={
    $('#sb').onclick=()=>say(p.de);setTimeout(()=>say(p.de),350);
    $('#opts').onclick=e=>{const b=e.target.closest('.pick');if(!b||lock)return;b.dataset.k===k?good(b,p.de,()=>{round++;step()}):bad(b)}};step()},
  quiz(l){const items=shuf(l.items);const step=()=>{if(round>=items.length)return nextLvl();const q=items[round];
-   $('#game').innerHTML=head(l)+(q.photo?`<img class="photo" src="${img(q.photo)}" alt="">`:'')+`<p class="center"><span class="label">${esc(q.q)}</span></p><div class="tapes" id="opts"></div><div class="fb" id="fb"></div>`;
-   tapes(shuf(q.o),q.a,()=>{if(q.say)say(q.say);round++;step()},false)};step()},
+   $('#game').innerHTML=head(l)+media(q)+`<p class="center"><span class="label">${esc(q.q)}</span></p><div class="tapes" id="opts"></div><div class="fb" id="fb"></div>`;
+   tapes(shuf(q.o),q.a,()=>{say(q.say||q.a);round++;step()},false)};step()},
+ listen(l){const items=shuf(l.items);const step=()=>{if(round>=items.length)return nextLvl();const q=items[round];
+   $('#game').innerHTML=head(l)+media(q)+`<button class="say" id="sb">🔊 Hör zu!</button><div class="tapes" id="opts"></div><div class="fb" id="fb"></div>`;
+   $('#sb').onclick=()=>say(q.say);setTimeout(()=>say(q.say),350);
+   tapes(shuf(q.o),q.a,()=>{round++;step()},false)};step()},
  build(l){const items=shuf(l.items);const step=()=>{if(round>=items.length)return nextLvl();const s=items[round];const words=s.de.split(' ');let got=[];const mix=shuf(words.map((w,i)=>({w,i})));
    $('#game').innerHTML=head(l)+`<p class="uk">«${esc(s.uk)}»</p><div class="row" id="row"></div><div class="pool" id="pool"></div><div class="fb" id="fb"></div>`;
    const draw=()=>{$('#row').innerHTML=got.map(x=>`<span class="tape">${esc(x.w)}</span>`).join('');

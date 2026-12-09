@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lektion 2 · Zahlen und Farben</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Fredoka:wght@500;700&family=Nunito:wght@600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+ <a class="back" href="index.html">← Усі уроки</a>
+ <div class="top"><h1 id="ttl">Lektion 2</h1><div class="stars" id="stars">⭐ 0</div></div>
+ <div class="map" id="map"></div>
+ <div class="sheet" id="game"></div>
+ <p class="credit" id="credit"></p>
+</div>
+<script>
+window.LESSON={
+ title:'Lektion 2 · Zahlen und Farben',
+ done:'Lektion 2 geschafft!',
+ photos:{},
+ levels:[
+  {type:'listen',name:'Zahlen',title:'Welche Zahl?',hint:'Натисни 🔊, послухай і знайди число.',items:[
+   {say:'drei',o:['3','8','13'],a:'3'},
+   {say:'sieben',o:['7','17','6'],a:'7'},
+   {say:'zwölf',o:['12','2','20'],a:'12'},
+   {say:'fünfzehn',o:['15','5','50'],a:'15'},
+   {say:'neun',o:['9','19','4'],a:'9'},
+   {say:'zwanzig',o:['20','12','2'],a:'20'},
+   {say:'null',o:['0','10','6'],a:'0'}]},
+  {type:'quiz',name:'Farben',title:'Welche Farbe?',hint:'Подивись на пляму фарби й обери колір.',items:[
+   {swatch:'#e53935',q:'Das ist …',o:['rot','blau','grün'],a:'rot',say:'Das ist rot.'},
+   {swatch:'#1e63d6',q:'Das ist …',o:['blau','gelb','grau'],a:'blau',say:'Das ist blau.'},
+   {swatch:'#fdd835',q:'Das ist …',o:['gelb','rosa','grün'],a:'gelb',say:'Das ist gelb.'},
+   {swatch:'#43a047',q:'Das ist …',o:['grün','braun','rot'],a:'grün',say:'Das ist grün.'},
+   {swatch:'#fb8c00',q:'Das ist …',o:['orange','lila','blau'],a:'orange',say:'Das ist orange.'},
+   {swatch:'#f48fb1',q:'Das ist …',o:['rosa','rot','weiß'],a:'rosa',say:'Das ist rosa.'},
+   {swatch:'#8e24aa',q:'Das ist …',o:['lila','blau','schwarz'],a:'lila',say:'Das ist lila.'},
+   {swatch:'#222',q:'Das ist …',o:['schwarz','braun','grau'],a:'schwarz',say:'Das ist schwarz.'}]},
+  {type:'quiz',name:'Wie alt?',title:'Wie alt bist du?',hint:'Скільки свічок на торті? Обери відповідь.',items:[
+   {big:'🎂 10',q:'Wie alt bist du?',o:['Ich bin zehn Jahre alt.','Ich bin zwölf Jahre alt.','Ich heiße zehn.'],a:'Ich bin zehn Jahre alt.'},
+   {big:'🎂 9',q:'Wie alt bist du?',o:['Ich bin neun Jahre alt.','Ich bin neunzehn Jahre alt.','Ich bin elf Jahre alt.'],a:'Ich bin neun Jahre alt.'},
+   {big:'🎂 8',q:'Wie alt bist du?',o:['Ich bin acht Jahre alt.','Ich bin achtzehn Jahre alt.','Ich bin sechs Jahre alt.'],a:'Ich bin acht Jahre alt.'},
+   {big:'🎂 11',q:'Wie alt bist du?',o:['Ich bin elf Jahre alt.','Ich bin zwölf Jahre alt.','Ich bin eins Jahre alt.'],a:'Ich bin elf Jahre alt.'}]},
+  {type:'quiz',name:'Kalender',title:'Tage und Jahreszeiten',hint:'Який день далі? Яка пора року?',items:[
+   {q:'Montag → Dienstag → …',o:['Mittwoch','Donnerstag','Sonntag'],a:'Mittwoch'},
+   {q:'Freitag → …',o:['Samstag','Montag','Dienstag'],a:'Samstag'},
+   {q:'Heute ist Mittwoch. Morgen ist …',o:['Donnerstag','Dienstag','Freitag'],a:'Donnerstag',say:'Morgen ist Donnerstag.'},
+   {q:'Januar → Februar → …',o:['März','Mai','Juni'],a:'März'},
+   {big:'❄️⛄',q:'Welche Jahreszeit?',o:['der Winter','der Sommer','der Herbst'],a:'der Winter'},
+   {big:'🌷🐣',q:'Welche Jahreszeit?',o:['der Frühling','der Winter','der Herbst'],a:'der Frühling'},
+   {big:'☀️🏖️',q:'Welche Jahreszeit?',o:['der Sommer','der Frühling','der Winter'],a:'der Sommer'},
+   {big:'🍂🍄',q:'Welche Jahreszeit?',o:['der Herbst','der Sommer','der Frühling'],a:'der Herbst'}]},
+  {type:'build',name:'Sätze',title:'Satz-Baumeister',hint:'Натискай слова по порядку і склади речення.',items:[
+   {de:'Ich bin zehn Jahre alt.',uk:'Мені десять років.'},
+   {de:'Welcher Tag ist heute?',uk:'Який сьогодні день?'},
+   {de:'Heute ist Montag.',uk:'Сьогодні понеділок.'},
+   {de:'Meine Lieblingsfarbe ist Blau.',uk:'Мій улюблений колір — синій.'}]}
+ ]
+};
+</script>
+<script src="game.js"></script>
+</body>
+</html>

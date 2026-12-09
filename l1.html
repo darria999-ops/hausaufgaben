@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lektion 1 · Hallo, guten Tag!</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Fredoka:wght@500;700&family=Nunito:wght@600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+ <a class="back" href="index.html">← Усі уроки</a>
+ <div class="top"><h1 id="ttl">Lektion 1</h1><div class="stars" id="stars">⭐ 0</div></div>
+ <div class="map" id="map"></div>
+ <div class="sheet" id="game"></div>
+ <p class="credit" id="credit"></p>
+</div>
+<script>
+window.LESSON={
+ title:'Lektion 1 · Hallo, guten Tag!',
+ done:'Lektion 1 geschafft!',
+ photos:{},
+ levels:[
+  {type:'quiz',name:'Hallo!',title:'Wer sagt was?',hint:'Подивись на годинник і обери привітання.',items:[
+   {big:'☀️ 8:00',q:'Вранці кажемо …',o:['Guten Morgen!','Gute Nacht!','Tschüss!'],a:'Guten Morgen!'},
+   {big:'🌞 13:00',q:'Вдень кажемо …',o:['Guten Tag!','Guten Morgen!','Gute Nacht!'],a:'Guten Tag!'},
+   {big:'🌆 19:00',q:'Ввечері кажемо …',o:['Guten Abend!','Guten Morgen!','Guten Tag!'],a:'Guten Abend!'},
+   {big:'🌙 22:00',q:'Перед сном кажемо …',o:['Gute Nacht!','Guten Tag!','Hallo!'],a:'Gute Nacht!'},
+   {big:'👋',q:'Прощаємося з другом …',o:['Tschüss!','Hallo!','Guten Morgen!'],a:'Tschüss!'}]},
+  {type:'listen',name:'ABC',title:'Welcher Buchstabe?',hint:'Натисни 🔊, послухай і знайди букву.',items:[
+   {say:'H',o:['H','A','K'],a:'H'},
+   {say:'E',o:['E','I','A'],a:'E'},
+   {say:'I',o:['I','E','J'],a:'I'},
+   {say:'J',o:['J','G','I'],a:'J'},
+   {say:'V',o:['V','F','W'],a:'V'},
+   {say:'W',o:['W','V','B'],a:'W'},
+   {say:'Z',o:['Z','C','S'],a:'Z'},
+   {say:'Ü',o:['Ü','U','Ö'],a:'Ü'}]},
+  {type:'listen',name:'Buchstabieren',title:'Wie schreibt man das?',hint:'Послухай букви і знайди імʼя.',items:[
+   {say:'L, A, U, R, A',o:['Laura','Lara','Paula'],a:'Laura'},
+   {say:'S, I, M, O, N',o:['Simon','Timon','Simone'],a:'Simon'},
+   {say:'A, N, N, A',o:['Anna','Hanna','Ana'],a:'Anna'},
+   {say:'M, A, X',o:['Max','Mia','Mats'],a:'Max'},
+   {say:'L, E, N, A',o:['Lena','Lea','Elena'],a:'Lena'}]},
+  {type:'quiz',name:'Ich heiße',title:'Wie heißt du?',hint:'Обери правильне слово або відповідь.',items:[
+   {q:'Ich … Anna.',o:['heiße','heißt','heißen'],a:'heiße',say:'Ich heiße Anna.'},
+   {q:'Wie … du?',o:['heißt','heiße','heißen'],a:'heißt',say:'Wie heißt du?'},
+   {q:'Hallo! Wie heißt du?',o:['Ich heiße Max.','Tschüss, Max!','Gute Nacht!'],a:'Ich heiße Max.'},
+   {q:'Wie schreibt man das?',o:['M – A – X','Danke!','Guten Tag!'],a:'M – A – X',say:'M, A, X'},
+   {q:'Як сказати «Привіт!» другу?',o:['Hallo!','Gute Nacht!','Tschüss!'],a:'Hallo!'}]},
+  {type:'build',name:'Sätze',title:'Satz-Baumeister',hint:'Натискай слова по порядку і склади речення.',items:[
+   {de:'Hallo, ich heiße Anna.',uk:'Привіт, мене звати Анна.'},
+   {de:'Wie heißt du?',uk:'Як тебе звати?'},
+   {de:'Guten Morgen, Frau Müller!',uk:'Доброго ранку, пані Мюллер!'},
+   {de:'Wie schreibt man das?',uk:'Як це пишеться?'}]}
+ ]
+};
+</script>
+<script src="game.js"></script>
+</body>
+</html>

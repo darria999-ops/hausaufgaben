@@ -74,4 +74,9 @@ button:focus-visible{outline:4px solid var(--dpink);outline-offset:4px}
 .credit a{color:var(--soft)}
 .conf{position:fixed;top:-30px;width:14px;height:26px;pointer-events:none;animation:fall 2.8s linear forwards;border-radius:2px}
 @keyframes fall{to{transform:translateY(112vh) rotate(540deg)}}
+/* big sticker text, colour blobs, flags */
+.big{text-align:center;font-family:Fredoka,sans-serif;font-weight:700;font-size:clamp(56px,14vw,96px);line-height:1.1;margin:6px 0 10px;color:var(--dpink)}
+.sw{display:block;margin:10px auto 16px}
+.sw.blob{width:min(210px,52vw);aspect-ratio:1;border-radius:46% 54% 42% 58%/55% 45% 55% 45%;box-shadow:inset 0 0 0 3px rgba(58,24,48,.08),0 12px 22px -10px rgba(58,24,48,.45);transform:rotate(-4deg)}
+.sw.flag{width:min(300px,70vw);aspect-ratio:3/2;border-radius:3px;box-shadow:0 0 0 7px #fff,0 0 0 8px rgba(58,24,48,.1),0 14px 26px -10px rgba(58,24,48,.45);transform:rotate(-1.5deg)}
 @media(max-width:480px){.tapes{grid-template-columns:minmax(0,1fr)}}

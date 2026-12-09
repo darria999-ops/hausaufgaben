@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lektion 6 · Spielen wir?</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Fredoka:wght@500;700&family=Nunito:wght@600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+ <a class="back" href="index.html">← Усі уроки</a>
+ <div class="top"><h1 id="ttl">Lektion 6</h1><div class="stars" id="stars">⭐ 0</div></div>
+ <div class="map" id="map"></div>
+ <div class="sheet" id="game"></div>
+ <p class="credit" id="credit"></p>
+</div>
+<script>
+window.LESSON={
+ title:'Lektion 6 · Spielen wir?',
+ done:'Lektion 6 geschafft!',
+ photos:{
+  fussball:{id:'photo-1575361204480-aadea25e6e68',de:'Fußball'},
+  basketball:{id:'photo-1650566924908-db62de4863af',de:'Basketball'},
+  tennis:{id:'photo-1615326882458-e0d45b097f55',de:'Tennis'},
+  karten:{id:'photo-1587644771479-5214e1579af2',de:'Karten'},
+  computer:{id:'photo-1588872657578-7efd1f1555ed',de:'Computer'},
+  gitarre:{id:'photo-1706356104839-5d3a4e8eb35f',de:'Gitarre'}
+ },
+ levels:[
+  {type:'see',name:'Was ist das?',title:'Spielen wir …?',hint:'Подивись на фото: у що граємо?',keys:['fussball','basketball','tennis','karten','computer','gitarre']},
+  {type:'quiz',name:'Ja oder nein?',title:'Ja, gern! oder Nein, keine Lust.',hint:'😀 — хочеш грати, 😒 — не хочеш. Обери відповідь.',items:[
+   {big:'😀',q:'Spielen wir Tennis?',o:['Ja, gern!','Nein, keine Lust.','Tschüss!'],a:'Ja, gern!'},
+   {big:'😒',q:'Spielen wir Karten?',o:['Nein, keine Lust.','Ja, gern!','Guten Tag!'],a:'Nein, keine Lust.'},
+   {big:'🤩',q:'Spielen wir Fußball?',o:['Ja, super!','Nein, keine Lust.','Ich heiße Fußball.'],a:'Ja, super!'},
+   {big:'😒',q:'Spielen wir Computer?',o:['Nein, keine Lust.','Ja, gern!','Ich bin zehn.'],a:'Nein, keine Lust.'}]},
+  {type:'quiz',name:'Frage',title:'Wie fragt man?',hint:'Обери правильне речення.',items:[
+   {photo:'fussball',q:'«Пограймо у футбол?»',o:['Spielen wir Fußball?','Wir spielen Fußball?','Fußball wir spielen?'],a:'Spielen wir Fußball?'},
+   {photo:'tennis',q:'«Ми граємо в теніс.»',o:['Wir spielen Tennis.','Spielen wir Tennis.','Tennis wir spielen.'],a:'Wir spielen Tennis.'},
+   {photo:'basketball',q:'Spielen … Basketball?',o:['wir','ich','du'],a:'wir',say:'Spielen wir Basketball?'},
+   {photo:'karten',q:'Друг питає: «Spielen wir Karten?» Ти не хочеш.',o:['Nein, keine Lust.','Ja, gern!','Hallo!'],a:'Nein, keine Lust.'},
+   {photo:'gitarre',q:'Ich … gern Gitarre.',o:['spiele','spielen','spielt'],a:'spiele',say:'Ich spiele gern Gitarre.'}]},
+  {type:'build',name:'Sätze',title:'Satz-Baumeister',hint:'Натискай слова по порядку і склади речення.',items:[
+   {de:'Spielen wir Fußball?',uk:'Пограймо у футбол?'},
+   {de:'Ja, gern!',uk:'Так, із задоволенням!'},
+   {de:'Nein, keine Lust.',uk:'Ні, не хочу.'},
+   {de:'Spielen wir Karten?',uk:'Пограймо в карти?'},
+   {de:'Ich spiele gern Basketball.',uk:'Я люблю грати в баскетбол.'}]}
+ ]
+};
+</script>
+<script src="game.js"></script>
+</body>
+</html>

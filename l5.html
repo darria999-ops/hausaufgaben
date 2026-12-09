@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lektion 5 · Hobbys und Sport</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Fredoka:wght@500;700&family=Nunito:wght@600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+ <a class="back" href="index.html">← Усі уроки</a>
+ <div class="top"><h1 id="ttl">Lektion 5</h1><div class="stars" id="stars">⭐ 0</div></div>
+ <div class="map" id="map"></div>
+ <div class="sheet" id="game"></div>
+ <p class="credit" id="credit"></p>
+</div>
+<script>
+window.LESSON={
+ title:'Lektion 5 · Hobbys und Sport',
+ done:'Lektion 5 geschafft!',
+ photos:{
+  fussball:{id:'photo-1575361204480-aadea25e6e68',de:'Fußball spielen'},
+  basketball:{id:'photo-1650566924908-db62de4863af',de:'Basketball spielen'},
+  tennis:{id:'photo-1615326882458-e0d45b097f55',de:'Tennis spielen'},
+  gitarre:{id:'photo-1706356104839-5d3a4e8eb35f',de:'Gitarre spielen'},
+  rad:{id:'photo-1789145349184-bb9032f6caa9',de:'Rad fahren'},
+  schwimmen:{id:'photo-1747494749148-c3f5018799c2',de:'schwimmen'},
+  malen:{id:'photo-1567594094405-9db7a9fce288',de:'malen'},
+  lesen:{id:'photo-1640628188924-4e5953b5ac39',de:'lesen'},
+  musik:{id:'photo-1583394838336-acd977736f90',de:'Musik hören'}
+ },
+ levels:[
+  {type:'see',name:'Was ist das?',title:'Was macht man da?',hint:'Подивись на фото і обери хобі.',keys:['fussball','basketball','tennis','gitarre','rad','schwimmen','malen','lesen','musik']},
+  {type:'hear',name:'Hör zu!',title:'Hör zu!',hint:'Натисни 🔊, послухай і знайди фото.',keys:['fussball','basketball','tennis','schwimmen','malen','musik']},
+  {type:'quiz',name:'gern',title:'Ich spiele gern …',hint:'Обери правильну форму слова.',items:[
+   {photo:'tennis',q:'Ich … gern Tennis.',o:['spiele','spielst','spielt'],a:'spiele',say:'Ich spiele gern Tennis.'},
+   {photo:'fussball',q:'Du … gern Fußball.',o:['spielst','spiele','spielt'],a:'spielst',say:'Du spielst gern Fußball.'},
+   {photo:'basketball',q:'Simon … gern Basketball.',o:['spielt','spiele','spielst'],a:'spielt',say:'Simon spielt gern Basketball.'},
+   {photo:'schwimmen',q:'Laura … gern.',o:['schwimmt','schwimme','schwimmst'],a:'schwimmt',say:'Laura schwimmt gern.'},
+   {photo:'malen',q:'Anna … gern.',o:['malt','male','malst'],a:'malt',say:'Anna malt gern.'},
+   {photo:'musik',q:'Ich … gern Musik.',o:['höre','hörst','hört'],a:'höre',say:'Ich höre gern Musik.'},
+   {photo:'rad',q:'Wir … gern Rad.',o:['fahren','fahre','fährst'],a:'fahren',say:'Wir fahren gern Rad.'}]},
+  {type:'quiz',name:'Was machst du?',title:'Was machst du gern?',hint:'Подивись на фото й обери речення.',items:[
+   {photo:'gitarre',q:'Was machst du gern?',o:['Ich spiele gern Gitarre.','Ich spiele gern Tennis.','Ich lese gern.'],a:'Ich spiele gern Gitarre.'},
+   {photo:'lesen',q:'Was machst du gern?',o:['Ich lese gern.','Ich male gern.','Ich schwimme gern.'],a:'Ich lese gern.'},
+   {photo:'rad',q:'Was machst du gern?',o:['Ich fahre gern Rad.','Ich höre gern Musik.','Ich spiele gern Fußball.'],a:'Ich fahre gern Rad.'},
+   {photo:'schwimmen',q:'Was machst du gern?',o:['Ich schwimme gern.','Ich klettere gern.','Ich lese gern.'],a:'Ich schwimme gern.'}]},
+  {type:'build',name:'Sätze',title:'Satz-Baumeister',hint:'Натискай слова по порядку і склади речення.',items:[
+   {de:'Ich spiele gern Fußball.',uk:'Я люблю грати у футбол.'},
+   {de:'Laura klettert gern.',uk:'Лаура любить лазити.'},
+   {de:'Was machst du gern?',uk:'Що ти любиш робити?'},
+   {de:'Ich höre gern Musik.',uk:'Я люблю слухати музику.'}]}
+ ]
+};
+</script>
+<script src="game.js"></script>
+</body>
+</html>
